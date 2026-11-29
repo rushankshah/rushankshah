@@ -1,4 +1,4 @@
-<h1 align=center>नमस्ते! (Hello) I am <a href='https://rushankshah.vercel.app/'>Rushank Shah</a></h1>
+<h1 align=center>नमस्ते! (Hello) I am <a href='https://rushankshah.com/'>Rushank Shah</a></h1>
 <p align=center><img src='https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif'></p>
 
 <p align='center'>
@@ -14,13 +14,13 @@
     <a href='https://x.com/rushankshah65' target="_blank">
         <img src='https://img.shields.io/badge/-rushankshah65-0072b1?style=flat&logo=X&logoColor=black&link=https://x.com/rushankshah65'>
     </a>
-    <a href='https://rushankshah.vercel.app/' target="_blank">
-        <img src='https://img.shields.io/badge/portfolio-web-black?style=curve&link=https://rushankshah.vercel.app/' alt='Website'>
+    <a href='https://rushankshah.com/' target="_blank">
+        <img src='https://img.shields.io/badge/portfolio-web-black?style=curve&link=https://rushankshah.com/' alt='Website'>
     </a>
 </p>
  
 <p align='center'>
-    <a href='https://rushankshah.vercel.app/#question'>
+    <a href='https://rushankshah.com/#question'>
         <picture>
             <source media='(prefers-color-scheme: dark)' srcset='./profile/ask-me-dark.svg'>
             <img src='./profile/ask-me-light.svg' alt='Ask me anything about Rushank…' width='680' />
@@ -46,7 +46,7 @@
 
 📝 Check out my insightful blogs on Medium: [Medium](https://rushankshah65.medium.com/)
 
-🌐 My portfolio just got a makeover, and now you can ask it anything about me: [rushankshah.vercel.app](https://rushankshah.vercel.app/)
+🌐 My portfolio just got a makeover, and now you can ask it anything about me: [rushankshah.com](https://rushankshah.com/)
 
 🚀 Past experiences include:
 
